@@ -41,7 +41,7 @@ export const personalData: PersonalInfo = {
   email: "md2023siyam@gmail.com",
   phone: "+880 18756-30734",
   location: "CHATTOGRAM, BANGLADESH",
-  resumeUrl: "/Nurul_Alam_Resume.pdf",
+  resumeUrl: "https://drive.google.com/file/d/1Zb1Bd8jb2nFAbATbc5swdkudVLkkzMdN/view?usp=sharing",
   socials: [
     { name: "GITHUB", label: "GITHUB", url: "https://github.com/NurulAlam0" },
     { name: "LINKEDIN", label: "LINKEDIN", url: "https://www.linkedin.com/in/siyam-dev/" },
