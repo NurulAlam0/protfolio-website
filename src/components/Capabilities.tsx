@@ -24,7 +24,7 @@ const educationData = [
     qualification: "Diploma in Engineering",
     institution: "Computer Science & Technology",
     location: "Muradpur, Chittagong",
-    result: "CGPA 3.50 / 4.00",
+    result: "CGPA 3.60 / 4.00",
     description:
       "Specializing in computer science and technology through engineering studies.",
     focus: ["Computer Science", "Engineering", "Technology"],
