@@ -30,8 +30,8 @@ export const Hero: React.FC = () => {
         <div className="lg:col-span-7 flex flex-col justify-center">
           {/* Small Mono Label */}
           <motion.div {...anim(0.1)} className="flex items-center gap-3 mb-6">
-            <span className="w-2 h-2 rounded-full bg-[#84B800] dark:bg-[#D6FF4D] animate-pulse" />
-            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#646059] dark:text-[#8d8a82]">
+            <span className="w-2 h-2 rounded-full bg-[#557000] dark:bg-[#D6FF4D] animate-pulse" />
+            <span className="font-mono text-[11px] uppercase tracking-[0.2em] text-[#3f3d38] dark:text-[#8d8a82]">
               {personalData.badge}
             </span>
           </motion.div>
@@ -47,7 +47,7 @@ export const Hero: React.FC = () => {
           {/* Muted Paragraph */}
           <motion.p
             {...anim(0.35)}
-            className="text-[#646059] dark:text-[#8d8a82] text-base sm:text-lg md:text-xl font-light leading-relaxed max-w-xl mb-10 transition-colors"
+            className="text-[#3f3d38] dark:text-[#8d8a82] text-base sm:text-lg md:text-xl font-light leading-relaxed max-w-xl mb-10 transition-colors"
           >
             {personalData.subheadline}
           </motion.p>
@@ -70,7 +70,7 @@ export const Hero: React.FC = () => {
             <button
               type="button"
               onClick={() => handleScrollTo("contact")}
-              className="inline-flex items-center justify-center font-mono text-[11px] font-normal tracking-[0.2em] uppercase text-[#141312] dark:text-[#EDE9E0] border border-black/20 dark:border-white/20 hover:border-[#7A9E00] dark:hover:border-[#D6FF4D] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] px-8 py-3.5 rounded-full bg-transparent hover:bg-black/[0.03] dark:hover:bg-[#D6FF4D]/[0.04] transition-all duration-300 transform active:scale-95 cursor-pointer"
+              className="inline-flex items-center justify-center font-mono text-[11px] font-normal tracking-[0.2em] uppercase text-[#141312] dark:text-[#EDE9E0] border border-black/20 dark:border-white/20 hover:border-[#557000] dark:hover:border-[#D6FF4D] hover:text-[#557000] dark:hover:text-[#D6FF4D] px-8 py-3.5 rounded-full bg-transparent hover:bg-black/[0.03] dark:hover:bg-[#D6FF4D]/[0.04] transition-all duration-300 transform active:scale-95 cursor-pointer"
             >
               GET IN TOUCH
             </button>
@@ -114,12 +114,12 @@ export const Hero: React.FC = () => {
         className="flex flex-col items-center justify-center pt-8 cursor-pointer select-none group"
         onClick={() => handleScrollTo("about")}
       >
-        <span className="font-mono text-[10px] tracking-[0.25em] text-[#646059] dark:text-[#8d8a82] group-hover:text-[#7A9E00] dark:group-hover:text-[#D6FF4D] transition-colors uppercase mb-2">
+        <span className="font-mono text-[10px] tracking-[0.25em] text-[#3f3d38] dark:text-[#8d8a82] group-hover:text-[#557000] dark:group-hover:text-[#D6FF4D] transition-colors uppercase mb-2">
           SCROLL
         </span>
         <div className="w-[1px] h-9 bg-black/10 dark:bg-white/10 relative overflow-hidden">
           <motion.div
-            className="w-full h-4 bg-[#84B800] dark:bg-[#D6FF4D]"
+            className="w-full h-4 bg-[#557000] dark:bg-[#D6FF4D]"
             animate={
               shouldReduceMotion
                 ? {}

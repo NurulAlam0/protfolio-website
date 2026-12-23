@@ -69,7 +69,7 @@ export const Capabilities: React.FC = () => {
           whileInView={shouldReduceMotion ? {} : { opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="font-mono text-[11px] tracking-[0.25em] text-[#646059] dark:text-[#8d8a82] uppercase mb-4"
+          className="font-mono text-[11px] tracking-[0.25em] text-[#3f3d38] dark:text-[#8d8a82] uppercase mb-4"
         >
           03 · EDUCATION
         </motion.div>
@@ -86,7 +86,7 @@ export const Capabilities: React.FC = () => {
 
         <div className="relative max-w-[900px] mx-auto">
           <div
-            className="absolute left-[19px] sm:left-[23px] top-8 bottom-8 w-px bg-[#7A9E00]/20 dark:bg-[#D6FF4D]/20"
+            className="absolute left-[19px] sm:left-[23px] top-8 bottom-8 w-px bg-[#557000]/20 dark:bg-[#D6FF4D]/20"
             aria-hidden="true"
           />
           <div className="flex flex-col gap-8 sm:gap-10">
@@ -100,26 +100,26 @@ export const Capabilities: React.FC = () => {
                 className="relative pl-12 sm:pl-16"
               >
                 <span
-                  className="absolute left-[12px] sm:left-[16px] top-7 w-4 h-4 rounded-full border-[5px] border-[#84B800] dark:border-[#D6FF4D] bg-[#F7F5F0] dark:bg-[#121110] shadow-[0_0_16px_rgba(132,184,0,0.2)] dark:shadow-[0_0_16px_rgba(214,255,77,0.2)]"
+                  className="absolute left-[12px] sm:left-[16px] top-7 w-4 h-4 rounded-full border-[5px] border-[#557000] dark:border-[#D6FF4D] bg-[#F7F5F0] dark:bg-[#121110] shadow-[0_0_16px_rgba(132,184,0,0.2)] dark:shadow-[0_0_16px_rgba(214,255,77,0.2)]"
                   aria-hidden="true"
                 />
 
-                <div className="bg-white dark:bg-[#1a1917] border border-black/[0.08] dark:border-white/[0.08] rounded-2xl p-6 sm:p-8 hover:border-[#7A9E00]/40 dark:hover:border-[#D6FF4D]/30 transition-all duration-300 shadow-sm dark:shadow-lg dark:shadow-black/20">
+                <div className="bg-white dark:bg-[#1a1917] border border-black/[0.08] dark:border-white/[0.08] rounded-2xl p-6 sm:p-8 hover:border-[#557000]/40 dark:hover:border-[#D6FF4D]/30 transition-all duration-300 shadow-sm dark:shadow-lg dark:shadow-black/20">
                   <div className="flex flex-col sm:flex-row sm:items-start gap-5 sm:gap-6">
-                    <div className="w-10 h-10 shrink-0 rounded-xl flex items-center justify-center text-[#7A9E00] dark:text-[#D6FF4D] bg-[#7A9E00]/10 dark:bg-[#D6FF4D]/10 border border-[#7A9E00]/15 dark:border-[#D6FF4D]/15">
+                    <div className="w-10 h-10 shrink-0 rounded-xl flex items-center justify-center text-[#557000] dark:text-[#D6FF4D] bg-[#557000]/10 dark:bg-[#D6FF4D]/10 border border-[#557000]/15 dark:border-[#D6FF4D]/15">
                       <item.Icon className="w-5 h-5" aria-hidden="true" />
                     </div>
 
                     <div className="min-w-0 flex-1">
                       <div className="flex flex-wrap items-center justify-between gap-x-4 gap-y-3 mb-3">
-                        <p className="font-mono text-[9px] sm:text-[10px] tracking-[0.16em] uppercase text-[#7A9E00] dark:text-[#D6FF4D]">
+                        <p className="font-mono text-[9px] sm:text-[10px] tracking-[0.16em] uppercase text-[#557000] dark:text-[#D6FF4D]">
                           {item.category}
                         </p>
                         <div className="flex flex-wrap gap-2">
-                          <span className="font-mono text-[9px] tracking-[0.08em] text-[#7A9E00] dark:text-[#D6FF4D] border border-[#7A9E00]/20 dark:border-[#D6FF4D]/20 bg-[#7A9E00]/[0.04] dark:bg-[#D6FF4D]/[0.04] rounded-full px-2.5 py-1">
+                          <span className="font-mono text-[9px] tracking-[0.08em] text-[#557000] dark:text-[#D6FF4D] border border-[#557000]/20 dark:border-[#D6FF4D]/20 bg-[#557000]/[0.04] dark:bg-[#D6FF4D]/[0.04] rounded-full px-2.5 py-1">
                             {item.result}
                           </span>
-                          <span className="font-mono text-[9px] tracking-[0.08em] text-[#646059] dark:text-[#8d8a82] border border-black/[0.08] dark:border-white/[0.08] rounded-full px-2.5 py-1">
+                          <span className="font-mono text-[9px] tracking-[0.08em] text-[#3f3d38] dark:text-[#8d8a82] border border-black/[0.08] dark:border-white/[0.08] rounded-full px-2.5 py-1">
                             {item.location}
                           </span>
                         </div>
@@ -128,30 +128,30 @@ export const Capabilities: React.FC = () => {
                       <h3 className="font-sans font-semibold text-lg sm:text-xl leading-snug text-[#141312] dark:text-[#EDE9E0] mt-2">
                         {item.qualification}
                       </h3>
-                      <p className="text-sm text-[#646059] dark:text-[#8d8a82] mt-2">
+                      <p className="text-sm text-[#3f3d38] dark:text-[#8d8a82] mt-2">
                         {item.institution}
                       </p>
                       {"status" in item && (
-                        <p className="text-sm text-[#7A9E00] dark:text-[#D6FF4D] mt-2">
+                        <p className="text-sm text-[#557000] dark:text-[#D6FF4D] mt-2">
                           {item.status}
                         </p>
                       )}
                     </div>
                   </div>
 
-                  <p className="text-sm leading-relaxed text-[#646059] dark:text-[#b0ada5] mt-7">
+                  <p className="text-sm leading-relaxed text-[#3f3d38] dark:text-[#b0ada5] mt-7">
                     {item.description}
                   </p>
 
                   <div className="mt-7 pt-5 border-t border-black/[0.06] dark:border-white/[0.08]">
-                    <p className="font-mono text-[9px] tracking-[0.16em] uppercase text-[#7A9E00] dark:text-[#D6FF4D] mb-3">
+                    <p className="font-mono text-[9px] tracking-[0.16em] uppercase text-[#557000] dark:text-[#D6FF4D] mb-3">
                       Key Focus & Learnings
                     </p>
                     <div className="flex flex-wrap gap-2.5">
                       {item.focus.map((focus) => (
                         <span
                           key={focus}
-                          className="font-mono text-[9px] tracking-[0.04em] text-[#55524c] dark:text-[#C2BFB7] bg-[#F7F5F0] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07] px-2.5 py-1.5 rounded-md"
+                          className="font-mono text-[9px] tracking-[0.04em] text-[#35332f] dark:text-[#C2BFB7] bg-[#F7F5F0] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07] px-2.5 py-1.5 rounded-md"
                         >
                           {focus}
                         </span>

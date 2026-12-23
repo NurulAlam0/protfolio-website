@@ -27,7 +27,7 @@ export const ProgressBar: React.FC = () => {
       aria-hidden="true"
     >
       <motion.div
-        className="h-full bg-[#84B800] dark:bg-[#D6FF4D] origin-left shadow-[0_0_10px_rgba(214,255,77,0.8)]"
+        className="h-full bg-[#557000] dark:bg-[#D6FF4D] origin-left shadow-[0_0_10px_rgba(214,255,77,0.8)]"
         style={{ scaleX: scrollProgress }}
         transition={shouldReduceMotion ? { duration: 0 } : { ease: "linear", duration: 0.05 }}
       />

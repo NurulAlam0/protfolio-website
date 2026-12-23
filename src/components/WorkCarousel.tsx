@@ -57,7 +57,7 @@ export const WorkCarousel: React.FC = () => {
           whileInView={shouldReduceMotion ? {} : { opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="font-mono text-[11px] tracking-[0.25em] text-[#646059] dark:text-[#8d8a82] uppercase mb-4"
+          className="font-mono text-[11px] tracking-[0.25em] text-[#3f3d38] dark:text-[#8d8a82] uppercase mb-4"
         >
           02 · SELECTED WORK
         </motion.div>
@@ -87,7 +87,7 @@ export const WorkCarousel: React.FC = () => {
                 type="button"
                 onClick={() => scrollByCard(-1)}
                 aria-label="Scroll left"
-                className="w-10 h-10 rounded-full border border-black/10 dark:border-white/10 flex items-center justify-center text-[#141312] dark:text-[#EDE9E0] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] hover:border-[#7A9E00]/40 dark:hover:border-[#D6FF4D]/40 transition-colors bg-white/80 dark:bg-[#1a1917]/50 shadow-xs"
+                className="w-10 h-10 rounded-full border border-black/10 dark:border-white/10 flex items-center justify-center text-[#141312] dark:text-[#EDE9E0] hover:text-[#557000] dark:hover:text-[#D6FF4D] hover:border-[#557000]/40 dark:hover:border-[#D6FF4D]/40 transition-colors bg-white/80 dark:bg-[#1a1917]/50 shadow-xs"
               >
                 <ArrowLeft className="w-4 h-4" />
               </button>
@@ -95,7 +95,7 @@ export const WorkCarousel: React.FC = () => {
                 type="button"
                 onClick={() => scrollByCard(1)}
                 aria-label="Scroll right"
-                className="w-10 h-10 rounded-full border border-black/10 dark:border-white/10 flex items-center justify-center text-[#141312] dark:text-[#EDE9E0] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] hover:border-[#7A9E00]/40 dark:hover:border-[#D6FF4D]/40 transition-colors bg-white/80 dark:bg-[#1a1917]/50 shadow-xs"
+                className="w-10 h-10 rounded-full border border-black/10 dark:border-white/10 flex items-center justify-center text-[#141312] dark:text-[#EDE9E0] hover:text-[#557000] dark:hover:text-[#D6FF4D] hover:border-[#557000]/40 dark:hover:border-[#D6FF4D]/40 transition-colors bg-white/80 dark:bg-[#1a1917]/50 shadow-xs"
               >
                 <ArrowRight className="w-4 h-4" />
               </button>
@@ -104,10 +104,10 @@ export const WorkCarousel: React.FC = () => {
             {/* FULL ARCHIVE -> Mono Link */}
             <Link
               to="/work"
-              className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#141312] dark:text-[#EDE9E0] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] flex items-center gap-2 group transition-colors"
+              className="font-mono text-[11px] tracking-[0.2em] uppercase text-[#141312] dark:text-[#EDE9E0] hover:text-[#557000] dark:hover:text-[#D6FF4D] flex items-center gap-2 group transition-colors"
             >
               <span>FULL ARCHIVE</span>
-              <span className="text-[#84B800] dark:text-[#D6FF4D] transform group-hover:translate-x-1 transition-transform">
+              <span className="text-[#557000] dark:text-[#D6FF4D] transform group-hover:translate-x-1 transition-transform">
                 →
               </span>
             </Link>
@@ -141,7 +141,7 @@ export const WorkCarousel: React.FC = () => {
               className="w-[min(300px,calc(100vw-3rem))] sm:w-[320px] lg:w-[calc((100vw-10rem)/3)] shrink-0 snap-start"
             >
               <div
-                className="group flex h-full flex-col rounded-xl overflow-hidden bg-[#FFFFFF] dark:bg-[#1a1917] border border-black/[0.08] dark:border-white/[0.08] hover:border-[#7A9E00]/40 dark:hover:border-[#D6FF4D]/40 transition-all duration-500 shadow-xl"
+                className="group flex h-full flex-col rounded-xl overflow-hidden bg-[#FFFFFF] dark:bg-[#1a1917] border border-black/[0.08] dark:border-white/[0.08] hover:border-[#557000]/40 dark:hover:border-[#D6FF4D]/40 transition-all duration-500 shadow-xl"
               >
                 <div className="relative aspect-video w-full overflow-hidden bg-[#e8e5de] dark:bg-[#141312]">
                   <img
@@ -160,15 +160,15 @@ export const WorkCarousel: React.FC = () => {
                 </div>
 
                 <div className="flex flex-1 flex-col p-4">
-                  <span className="font-mono text-xs font-semibold tracking-[0.25em] text-[#7A9E00] dark:text-[#D6FF4D] block mb-1">
+                  <span className="font-mono text-xs font-semibold tracking-[0.25em] text-[#557000] dark:text-[#D6FF4D] block mb-1">
                     {project.id}
                   </span>
 
-                  <h3 className="font-serif text-2xl text-[#141312] dark:text-[#EDE9E0] leading-tight mb-2 group-hover:text-[#7A9E00] dark:group-hover:text-[#D6FF4D] transition-colors">
+                  <h3 className="font-serif text-2xl text-[#141312] dark:text-[#EDE9E0] leading-tight mb-2 group-hover:text-[#557000] dark:group-hover:text-[#D6FF4D] transition-colors">
                     {project.title}
                   </h3>
 
-                  <p className="text-sm text-[#646059] dark:text-[#C2BFB7] line-clamp-2 mb-3 font-light">
+                  <p className="text-sm text-[#3f3d38] dark:text-[#C2BFB7] line-clamp-2 mb-3 font-light">
                     {project.description}
                   </p>
 
@@ -176,7 +176,7 @@ export const WorkCarousel: React.FC = () => {
                     {project.tags.slice(0, 3).map((tag) => (
                       <span
                         key={tag}
-                        className="font-mono text-[9px] tracking-[0.15em] uppercase text-[#646059] dark:text-[#C2BFB7] bg-black/[0.04] dark:bg-white/[0.05] px-2 py-0.5 rounded border border-black/[0.08] dark:border-white/[0.1]"
+                        className="font-mono text-[9px] tracking-[0.15em] uppercase text-[#3f3d38] dark:text-[#C2BFB7] bg-black/[0.04] dark:bg-white/[0.05] px-2 py-0.5 rounded border border-black/[0.08] dark:border-white/[0.1]"
                       >
                         {tag}
                       </span>
@@ -190,7 +190,7 @@ export const WorkCarousel: React.FC = () => {
                           href={project.githubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-[#7A9E00] dark:text-[#D6FF4D]"
+                          className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-[#557000] dark:text-[#D6FF4D]"
                         >
                           <Code2 className="w-3.5 h-3.5" /> Client GitHub
                         </a>
@@ -198,7 +198,7 @@ export const WorkCarousel: React.FC = () => {
                           href={project.serverGithubUrl}
                           target="_blank"
                           rel="noopener noreferrer"
-                          className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-[#7A9E00] dark:text-[#D6FF4D]"
+                          className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-[#557000] dark:text-[#D6FF4D]"
                         >
                           <Code2 className="w-3.5 h-3.5" /> Server GitHub
                         </a>
@@ -208,7 +208,7 @@ export const WorkCarousel: React.FC = () => {
                         href={project.githubUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-[#7A9E00] dark:text-[#D6FF4D]"
+                        className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-[#557000] dark:text-[#D6FF4D]"
                       >
                         <Code2 className="w-3.5 h-3.5" /> Code
                       </a>
@@ -217,7 +217,7 @@ export const WorkCarousel: React.FC = () => {
                       href={project.liveUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-[#7A9E00] dark:text-[#D6FF4D]"
+                      className="inline-flex items-center gap-1.5 font-mono text-[10px] tracking-[0.12em] uppercase text-[#557000] dark:text-[#D6FF4D]"
                     >
                       <ArrowUpRight className="w-3.5 h-3.5" /> Live Demo
                     </a>

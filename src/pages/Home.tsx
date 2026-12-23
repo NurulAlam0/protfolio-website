@@ -9,7 +9,7 @@ import { Footer } from "../components/Footer";
 
 export const Home: React.FC = () => {
   return (
-    <main className="min-h-screen bg-[#F7F5F0] dark:bg-[#121110] text-[#646059] dark:text-[#8d8a82] transition-colors duration-300">
+    <main className="min-h-screen bg-[#F7F5F0] dark:bg-[#121110] text-[#3f3d38] dark:text-[#8d8a82] transition-colors duration-300">
       <Hero />
       <About />
       <WorkCarousel />

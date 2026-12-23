@@ -65,7 +65,7 @@ export const Contact: React.FC = () => {
           whileInView={shouldReduceMotion ? {} : { opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="font-mono text-[11px] tracking-[0.25em] text-[#646059] dark:text-[#8d8a82] uppercase mb-4"
+          className="font-mono text-[11px] tracking-[0.25em] text-[#3f3d38] dark:text-[#8d8a82] uppercase mb-4"
         >
           05 · CONTACT
         </motion.div>
@@ -91,31 +91,31 @@ export const Contact: React.FC = () => {
             transition={{ duration: 0.6, delay: 0.2 }}
             className="lg:col-span-5 flex flex-col justify-start"
           >
-            <p className="text-base sm:text-lg text-[#646059] dark:text-[#8d8a82] leading-relaxed font-light mb-10 max-w-md transition-colors">
+            <p className="text-base sm:text-lg text-[#3f3d38] dark:text-[#8d8a82] leading-relaxed font-light mb-10 max-w-md transition-colors">
               Have an upcoming product, an engineering challenge, or a contract in mind? Reach out directly via email or the form.
             </p>
 
             <div className="space-y-8">
               {/* Email */}
               <div className="group">
-                <span className="font-mono text-[10px] tracking-[0.25em] text-[#646059] dark:text-[#8d8a82] uppercase block mb-1.5">
+                <span className="font-mono text-[10px] tracking-[0.25em] text-[#3f3d38] dark:text-[#8d8a82] uppercase block mb-1.5">
                   EMAIL
                 </span>
                 <div className="flex items-center gap-3">
                   <a
                     href={`mailto:${personalData.email}`}
-                    className="font-mono text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] transition-colors"
+                    className="font-mono text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] hover:text-[#557000] dark:hover:text-[#D6FF4D] transition-colors"
                   >
                     {personalData.email}
                   </a>
                   <button
                     type="button"
                     onClick={() => copyToClipboard(personalData.email, "email")}
-                    className="text-[#646059] dark:text-[#8d8a82] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] p-1 transition-colors cursor-pointer"
+                    className="text-[#3f3d38] dark:text-[#8d8a82] hover:text-[#557000] dark:hover:text-[#D6FF4D] p-1 transition-colors cursor-pointer"
                     title="Copy email"
                   >
                     {copiedType === "email" ? (
-                      <Check className="w-3.5 h-3.5 text-[#7A9E00] dark:text-[#D6FF4D]" />
+                      <Check className="w-3.5 h-3.5 text-[#557000] dark:text-[#D6FF4D]" />
                     ) : (
                       <Copy className="w-3.5 h-3.5" />
                     )}
@@ -125,24 +125,24 @@ export const Contact: React.FC = () => {
 
               {/* Phone */}
               <div className="group">
-                <span className="font-mono text-[10px] tracking-[0.25em] text-[#646059] dark:text-[#8d8a82] uppercase block mb-1.5">
+                <span className="font-mono text-[10px] tracking-[0.25em] text-[#3f3d38] dark:text-[#8d8a82] uppercase block mb-1.5">
                   PHONE
                 </span>
                 <div className="flex items-center gap-3">
                   <a
                     href={`tel:${personalData.phone}`}
-                    className="font-mono text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] transition-colors"
+                    className="font-mono text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] hover:text-[#557000] dark:hover:text-[#D6FF4D] transition-colors"
                   >
                     {personalData.phone}
                   </a>
                   <button
                     type="button"
                     onClick={() => copyToClipboard(personalData.phone, "phone")}
-                    className="text-[#646059] dark:text-[#8d8a82] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] p-1 transition-colors cursor-pointer"
+                    className="text-[#3f3d38] dark:text-[#8d8a82] hover:text-[#557000] dark:hover:text-[#D6FF4D] p-1 transition-colors cursor-pointer"
                     title="Copy phone"
                   >
                     {copiedType === "phone" ? (
-                      <Check className="w-3.5 h-3.5 text-[#7A9E00] dark:text-[#D6FF4D]" />
+                      <Check className="w-3.5 h-3.5 text-[#557000] dark:text-[#D6FF4D]" />
                     ) : (
                       <Copy className="w-3.5 h-3.5" />
                     )}
@@ -152,7 +152,7 @@ export const Contact: React.FC = () => {
 
               {/* Location */}
               <div>
-                <span className="font-mono text-[10px] tracking-[0.25em] text-[#646059] dark:text-[#8d8a82] uppercase block mb-1.5">
+                <span className="font-mono text-[10px] tracking-[0.25em] text-[#3f3d38] dark:text-[#8d8a82] uppercase block mb-1.5">
                   LOCATION
                 </span>
                 <span className="font-mono text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0]">
@@ -173,17 +173,17 @@ export const Contact: React.FC = () => {
             <div className="bg-white dark:bg-[#1a1917] border border-black/[0.06] dark:border-white/[0.06] rounded-2xl p-8 sm:p-10 shadow-xl dark:shadow-2xl relative transition-colors">
               {submitted ? (
                 <div className="py-12 flex flex-col items-center justify-center text-center">
-                  <div className="w-12 h-12 rounded-full bg-[#84B800]/10 dark:bg-[#D6FF4D]/10 border border-[#84B800]/30 dark:border-[#D6FF4D]/30 flex items-center justify-center text-[#7A9E00] dark:text-[#D6FF4D] mb-4">
+                  <div className="w-12 h-12 rounded-full bg-[#557000]/10 dark:bg-[#D6FF4D]/10 border border-[#557000]/30 dark:border-[#D6FF4D]/30 flex items-center justify-center text-[#557000] dark:text-[#D6FF4D] mb-4">
                     <Check className="w-6 h-6" />
                   </div>
                   <h3 className="font-serif text-3xl text-[#141312] dark:text-[#EDE9E0] mb-2">Message received</h3>
-                  <p className="text-[#646059] dark:text-[#8d8a82] text-sm max-w-sm mb-6 font-light">
+                  <p className="text-[#3f3d38] dark:text-[#8d8a82] text-sm max-w-sm mb-6 font-light">
                     Thank you for reaching out. I'll get back to you shortly.
                   </p>
                   <button
                     type="button"
                     onClick={() => setSubmitted(false)}
-                    className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#7A9E00] dark:text-[#D6FF4D] hover:underline cursor-pointer"
+                    className="font-mono text-[10px] tracking-[0.2em] uppercase text-[#557000] dark:text-[#D6FF4D] hover:underline cursor-pointer"
                   >
                     SEND ANOTHER NOTE
                   </button>
@@ -194,7 +194,7 @@ export const Contact: React.FC = () => {
                   <div className="flex flex-col gap-2">
                     <label
                       htmlFor="name"
-                      className="font-mono text-[10px] tracking-[0.2em] text-[#646059] dark:text-[#8d8a82] uppercase"
+                      className="font-mono text-[10px] tracking-[0.2em] text-[#3f3d38] dark:text-[#8d8a82] uppercase"
                     >
                       NAME
                     </label>
@@ -204,7 +204,7 @@ export const Contact: React.FC = () => {
                       required
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      className="w-full bg-transparent border-b border-black/15 dark:border-white/15 focus:border-[#7A9E00] dark:focus:border-[#D6FF4D] pb-3 text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] placeholder:text-[#646059]/40 dark:placeholder:text-[#8d8a82]/40 outline-none transition-colors font-sans"
+                      className="w-full bg-transparent border-b border-black/15 dark:border-white/15 focus:border-[#557000] dark:focus:border-[#D6FF4D] pb-3 text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] placeholder:text-[#3f3d38]/40 dark:placeholder:text-[#8d8a82]/40 outline-none transition-colors font-sans"
                     />
                   </div>
 
@@ -212,7 +212,7 @@ export const Contact: React.FC = () => {
                   <div className="flex flex-col gap-2">
                     <label
                       htmlFor="email"
-                      className="font-mono text-[10px] tracking-[0.2em] text-[#646059] dark:text-[#8d8a82] uppercase"
+                      className="font-mono text-[10px] tracking-[0.2em] text-[#3f3d38] dark:text-[#8d8a82] uppercase"
                     >
                       EMAIL
                     </label>
@@ -222,7 +222,7 @@ export const Contact: React.FC = () => {
                       required
                       value={formData.email}
                       onChange={(e) => setFormData({ ...formData, email: e.target.value })}
-                      className="w-full bg-transparent border-b border-black/15 dark:border-white/15 focus:border-[#7A9E00] dark:focus:border-[#D6FF4D] pb-3 text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] placeholder:text-[#646059]/40 dark:placeholder:text-[#8d8a82]/40 outline-none transition-colors font-sans"
+                      className="w-full bg-transparent border-b border-black/15 dark:border-white/15 focus:border-[#557000] dark:focus:border-[#D6FF4D] pb-3 text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] placeholder:text-[#3f3d38]/40 dark:placeholder:text-[#8d8a82]/40 outline-none transition-colors font-sans"
                     />
                   </div>
 
@@ -230,7 +230,7 @@ export const Contact: React.FC = () => {
                   <div className="flex flex-col gap-2">
                     <label
                       htmlFor="message"
-                      className="font-mono text-[10px] tracking-[0.2em] text-[#646059] dark:text-[#8d8a82] uppercase"
+                      className="font-mono text-[10px] tracking-[0.2em] text-[#3f3d38] dark:text-[#8d8a82] uppercase"
                     >
                       MESSAGE
                     </label>
@@ -240,7 +240,7 @@ export const Contact: React.FC = () => {
                       rows={4}
                       value={formData.message}
                       onChange={(e) => setFormData({ ...formData, message: e.target.value })}
-                      className="w-full bg-transparent border-b border-black/15 dark:border-white/15 focus:border-[#7A9E00] dark:focus:border-[#D6FF4D] pb-3 text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] placeholder:text-[#646059]/40 dark:placeholder:text-[#8d8a82]/40 outline-none resize-none transition-colors font-sans"
+                      className="w-full bg-transparent border-b border-black/15 dark:border-white/15 focus:border-[#557000] dark:focus:border-[#D6FF4D] pb-3 text-sm sm:text-base text-[#141312] dark:text-[#EDE9E0] placeholder:text-[#3f3d38]/40 dark:placeholder:text-[#8d8a82]/40 outline-none resize-none transition-colors font-sans"
                     />
                   </div>
 

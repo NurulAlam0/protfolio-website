@@ -17,14 +17,14 @@ export const Footer: React.FC = () => {
             <h2 className="font-sans font-semibold text-3xl sm:text-4xl tracking-tight">
               Let&apos;s Connect
             </h2>
-            <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#646059] dark:text-[#b0a9c2]">
+            <p className="mt-3 text-sm sm:text-base leading-relaxed text-[#3f3d38] dark:text-[#b0a9c2]">
               Have a project in mind or want to work together? Feel free to reach
               out. I&apos;m always open to discussing new projects and opportunities.
             </p>
           </div>
 
           <div className="sm:text-right">
-            <p className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#646059] dark:text-[#b0a9c2] mb-4">
+            <p className="font-mono text-[10px] tracking-[0.22em] uppercase text-[#3f3d38] dark:text-[#b0a9c2] mb-4">
               Follow Me
             </p>
             <nav aria-label="Social links" className="flex items-center gap-3 sm:justify-end">
@@ -46,7 +46,7 @@ export const Footer: React.FC = () => {
                     title={social.label}
                     target={social.url.startsWith("mailto:") ? undefined : "_blank"}
                     rel={social.url.startsWith("mailto:") ? undefined : "noopener noreferrer"}
-                    className="w-10 h-10 rounded-full border border-black/[0.08] dark:border-white/[0.12] bg-white/50 dark:bg-white/[0.04] flex items-center justify-center text-[#646059] dark:text-[#b0a9c2] hover:text-[#7A9E00] dark:hover:text-[#D6FF4D] hover:border-[#7A9E00]/40 dark:hover:border-[#D6FF4D]/40 transition-colors"
+                    className="w-10 h-10 rounded-full border border-black/[0.08] dark:border-white/[0.12] bg-white/50 dark:bg-white/[0.04] flex items-center justify-center text-[#3f3d38] dark:text-[#b0a9c2] hover:text-[#557000] dark:hover:text-[#D6FF4D] hover:border-[#557000]/40 dark:hover:border-[#D6FF4D]/40 transition-colors"
                   >
                     <Icon className="w-4 h-4" aria-hidden="true" />
                   </a>
@@ -56,7 +56,7 @@ export const Footer: React.FC = () => {
           </div>
         </div>
 
-        <div className="border-t border-black/[0.08] dark:border-white/[0.12] pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#646059] dark:text-[#9b93ae]">
+        <div className="border-t border-black/[0.08] dark:border-white/[0.12] pt-5 flex flex-col sm:flex-row sm:items-center justify-between gap-2 text-xs text-[#3f3d38] dark:text-[#9b93ae]">
           <p>
             © {currentYear} {personalData.name}. All rights reserved.
           </p>
