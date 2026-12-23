@@ -5,35 +5,40 @@ export interface Capability {
   chips: string[];
 }
 
+export interface Skill {
+  name: string;
+  level: number;
+}
+
 export interface SkillGroup {
   title: string;
-  skills: string[];
+  skills: Skill[];
 }
 
 export const skillGroupsData: SkillGroup[] = [
   {
     title: "Frontend Development",
-    skills: ["HTML5", "CSS3", "Tailwind CSS", "JavaScript", "React", "TypeScript", "Responsive Design"]
+    skills: [{ name: "HTML5", level: 90 }, { name: "CSS3", level: 90 }, { name: "Tailwind CSS", level: 90 }, { name: "JavaScript", level: 90 }, { name: "React", level: 90 }, { name: "Next.js", level: 90 }, { name: "TypeScript", level: 85 }, { name: "Responsive Design", level: 90 }]
   },
   {
     title: "Backend Development",
-    skills: ["Node.js", "Express", "REST API Development", "Authentication", "JWT"]
+    skills: [{ name: "Node.js", level: 85 }, { name: "Express", level: 85 }, { name: "REST API Development", level: 85 }, { name: "Authentication", level: 85 }, { name: "JWT", level: 85 }]
   },
   {
     title: "Database",
-    skills: ["MongoDB", "Mongoose"]
+    skills: [{ name: "MongoDB", level: 85 }, { name: "Mongoose", level: 85 }]
   },
   {
     title: "Version Control & Tools",
-    skills: ["Git", "GitHub", "VS Code", "Postman"]
+    skills: [{ name: "Git", level: 85 }, { name: "GitHub", level: 85 }, { name: "VS Code", level: 90 }, { name: "Postman", level: 80 }]
   },
   {
     title: "Other Skills",
-    skills: ["API Integration", "Debugging", "Problem Solving", "Framer Motion"]
+    skills: [{ name: "API Integration", level: 85 }, { name: "Debugging", level: 85 }, { name: "Problem Solving", level: 85 }, { name: "Framer Motion", level: 80 }]
   },
   {
     title: "AI Tools & Prompt Engineering",
-    skills: ["Cursor", "Antigravity", "ChatGPT", "Prompt Engineering"]
+    skills: [{ name: "Cursor", level: 90 }, { name: "Antigravity", level: 85 }, { name: "ChatGPT", level: 90 }, { name: "Prompt Engineering", level: 90 }]
   }
 ];
 

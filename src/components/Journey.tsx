@@ -51,14 +51,27 @@ export const Journey: React.FC = () => {
               <div className="h-px w-full bg-black/[0.06] dark:bg-white/[0.08] mb-5 relative">
                 <span className="absolute left-0 top-0 h-px w-10 bg-[#84B800] dark:bg-[#D6FF4D] transition-all duration-300 group-hover:w-16" />
               </div>
-              <div className="flex flex-wrap content-start gap-2">
+              <div className="flex flex-col gap-3.5">
                 {group.skills.map((skill) => (
-                  <span
-                    key={skill}
-                    className="font-mono text-[10px] tracking-[0.08em] text-[#55524c] dark:text-[#C2BFB7] bg-[#F7F5F0] dark:bg-white/[0.04] border border-black/[0.07] dark:border-white/[0.07] px-3 py-1.5 rounded-lg group-hover:border-[#7A9E00]/15 dark:group-hover:border-[#D6FF4D]/15 transition-colors"
-                  >
-                    {skill}
-                  </span>
+                  <div key={skill.name}>
+                    <div className="flex items-center justify-between mb-1.5">
+                      <span className="font-mono text-[11px] tracking-[0.08em] text-[#55524c] dark:text-[#C2BFB7]">
+                        {skill.name}
+                      </span>
+                      <span className="font-mono text-[11px] font-semibold text-[#7A9E00] dark:text-[#D6FF4D]">
+                        {skill.level}%
+                      </span>
+                    </div>
+                    <div className="h-1.5 w-full rounded-full bg-black/[0.07] dark:bg-white/[0.08] overflow-hidden">
+                      <motion.div
+                        initial={shouldReduceMotion ? { width: `${skill.level}%` } : { width: 0 }}
+                        whileInView={{ width: `${skill.level}%` }}
+                        viewport={{ once: true }}
+                        transition={{ duration: 0.9, ease: "easeOut" }}
+                        className="h-full rounded-full bg-[#84B800] dark:bg-[#D6FF4D]"
+                      />
+                    </div>
+                  </div>
                 ))}
               </div>
             </motion.div>
