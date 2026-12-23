@@ -1,13 +1,6 @@
-export interface Capability {
-  index: string;
-  title: string;
-  description: string;
-  chips: string[];
-}
-
 export interface Skill {
   name: string;
-  level: number;
+  icon?: string;
 }
 
 export interface SkillGroup {
@@ -17,30 +10,41 @@ export interface SkillGroup {
 
 export const skillGroupsData: SkillGroup[] = [
   {
-    title: "Frontend Development",
-    skills: [{ name: "HTML5", level: 90 }, { name: "CSS3", level: 90 }, { name: "Tailwind CSS", level: 90 }, { name: "JavaScript", level: 90 }, { name: "React", level: 90 }, { name: "Next.js", level: 90 }, { name: "TypeScript", level: 85 }, { name: "Responsive Design", level: 90 }]
+    title: "Languages",
+    skills: [{ name: "JavaScript", icon: "https://cdn.simpleicons.org/javascript" }, { name: "TypeScript", icon: "https://cdn.simpleicons.org/typescript" }, { name: "HTML5", icon: "https://cdn.simpleicons.org/html5" }, { name: "CSS3", icon: "https://cdn.simpleicons.org/css3" }, { name: "Python", icon: "https://cdn.simpleicons.org/python" }]
   },
   {
-    title: "Backend Development",
-    skills: [{ name: "Node.js", level: 85 }, { name: "Express", level: 85 }, { name: "REST API Development", level: 85 }, { name: "Authentication", level: 85 }, { name: "JWT", level: 85 }]
+    title: "Frontend",
+    skills: [{ name: "React", icon: "https://cdn.simpleicons.org/react" }, { name: "Next.js", icon: "https://cdn.simpleicons.org/nextdotjs" }, { name: "Tailwind CSS", icon: "https://cdn.simpleicons.org/tailwindcss" }, { name: "DaisyUI", icon: "https://cdn.simpleicons.org/daisyui" }, { name: "HeroUI" }, { name: "Shadcn UI", icon: "https://cdn.simpleicons.org/shadcnui" }, { name: "Framer Motion", icon: "https://cdn.simpleicons.org/framer" }]
   },
   {
-    title: "Database",
-    skills: [{ name: "MongoDB", level: 85 }, { name: "Mongoose", level: 85 }]
+    title: "Backend & Database",
+    skills: [{ name: "Node.js", icon: "https://cdn.simpleicons.org/nodedotjs" }, { name: "Express.js", icon: "https://cdn.simpleicons.org/express" }, { name: "REST APIs" }, { name: "JWT", icon: "https://cdn.simpleicons.org/jsonwebtokens" }, { name: "Better Auth" }, { name: "MongoDB", icon: "https://cdn.simpleicons.org/mongodb" }, { name: "PostgreSQL", icon: "https://cdn.simpleicons.org/postgresql" }, { name: "Redis", icon: "https://cdn.simpleicons.org/redis" }, { name: "Prisma", icon: "https://cdn.simpleicons.org/prisma" }]
   },
   {
-    title: "Version Control & Tools",
-    skills: [{ name: "Git", level: 85 }, { name: "GitHub", level: 85 }, { name: "VS Code", level: 90 }, { name: "Postman", level: 80 }]
+    title: "Payments & Integrations",
+    skills: [{ name: "Stripe", icon: "https://cdn.simpleicons.org/stripe" }, { name: "SSLCommerz" }, { name: "Postman", icon: "https://cdn.simpleicons.org/postman" }]
   },
   {
-    title: "Other Skills",
-    skills: [{ name: "API Integration", level: 85 }, { name: "Debugging", level: 85 }, { name: "Problem Solving", level: 85 }, { name: "Framer Motion", level: 80 }]
+    title: "Development & Deployment",
+    skills: [{ name: "Git", icon: "https://cdn.simpleicons.org/git" }, { name: "GitHub", icon: "https://cdn.simpleicons.org/github" }, { name: "GitHub Actions", icon: "https://cdn.simpleicons.org/githubactions" }, { name: "Docker", icon: "https://cdn.simpleicons.org/docker" }, { name: "Vercel", icon: "https://cdn.simpleicons.org/vercel" }, { name: "Netlify", icon: "https://cdn.simpleicons.org/netlify" }, { name: "VS Code" }, { name: "Jest", icon: "https://cdn.simpleicons.org/jest" }]
   },
   {
-    title: "AI Tools & Prompt Engineering",
-    skills: [{ name: "Cursor", level: 90 }, { name: "Antigravity", level: 85 }, { name: "ChatGPT", level: 90 }, { name: "Prompt Engineering", level: 90 }]
-  }
+    title: "AI Tools",
+    skills: [{ name: "GitHub Copilot", icon: "https://cdn.simpleicons.org/githubcopilot" }, { name: "Cursor", icon: "https://cdn.simpleicons.org/cursor" }, { name: "Claude Code", icon: "https://cdn.simpleicons.org/claude" }, { name: "ChatGPT" }, { name: "Gemini", icon: "https://cdn.simpleicons.org/googlegemini" }, { name: "DeepSeek", icon: "https://cdn.simpleicons.org/deepseek" }, { name: "OpenAI API" }, { name: "Prompt Engineering" }]
+  },
+  {
+    title: "Design",
+    skills: [{ name: "Figma", icon: "https://cdn.simpleicons.org/figma" }]
+  },
 ];
+
+export interface Capability {
+  index: string;
+  title: string;
+  description: string;
+  chips: string[];
+}
 
 export const capabilitiesData: Capability[] = [
   {
