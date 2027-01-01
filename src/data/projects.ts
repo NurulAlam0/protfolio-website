@@ -14,6 +14,16 @@ export const projectsData: Project[] = [
   {
     id: "01",
     year: "2026",
+    title: "CareFlow – Hospital Appointment Management System",
+    description: "A full-stack hospital appointment system for patients, doctors, receptionists and admins with scheduling, SSLCommerz payment, Zoom video consultation, prescriptions, billing and three privacy-safe AI agents.",
+    tags: ["NEXT.JS", "TYPESCRIPT", "MONGODB", "TAILWIND CSS", "AI AGENTS"],
+    image: "https://care-flow-nu-tawny.vercel.app/images/careflow-home-hero.png",
+    githubUrl: "https://github.com/NurulAlam0/CareFlow-",
+    liveUrl: "https://care-flow-nu-tawny.vercel.app"
+  },
+  {
+    id: "02",
+    year: "2026",
     title: "EquipRent – Full-Stack Equipment Rental Platform",
     description: "A full-stack equipment rental marketplace to browse, book, and manage rental equipment with role-based dashboards and Stripe checkout.",
     tags: ["NEXT.JS", "TYPESCRIPT", "NODE.JS", "MONGODB", "TAILWIND CSS"],
@@ -23,7 +33,7 @@ export const projectsData: Project[] = [
     liveUrl: "https://equp-rent-client.vercel.app/"
   },
   {
-    id: "02",
+    id: "03",
     year: "2026",
     title: "KrishiHaat – Farm-to-Home Harvest Pre-Order Platform",
     description: "A full-stack, role-based harvest pre-order platform where verified farmer groups list upcoming harvests and city buyers pre-order in kilograms with online payment, plus a Gemini-powered AI assistant.",
@@ -34,7 +44,7 @@ export const projectsData: Project[] = [
     liveUrl: "https://krisi-hat-client.vercel.app"
   },
   {
-    id: "03",
+    id: "04",
     year: "2026",
     title: "UnityCare – Volunteer Platform",
     description: "A full-stack volunteering platform connecting volunteers with local community events and initiatives.",
@@ -45,7 +55,7 @@ export const projectsData: Project[] = [
     liveUrl: "https://unity-care-client.vercel.app/"
   },
   {
-    id: "04",
+    id: "05",
     year: "2026",
     title: "FitLog – Workout Tracker",
     description: "A modern fitness app to plan workouts, track sets, and monitor progress.",
@@ -55,7 +65,7 @@ export const projectsData: Project[] = [
     liveUrl: "https://fitlog-app-livid.vercel.app/"
   },
   {
-    id: "05",
+    id: "06",
     year: "2026",
     title: "Bazar Dor – Daily Market Price",
     description: "A Bangla marketplace app for checking daily prices of essential products.",
@@ -65,7 +75,7 @@ export const projectsData: Project[] = [
     liveUrl: "https://bazar-dor-ruby.vercel.app/"
   },
   {
-    id: "06",
+    id: "07",
     year: "2026",
     title: "Bangla News 24 – News Portal",
     description: "A modern Bangla news portal for browsing trending and latest news.",
@@ -75,7 +85,7 @@ export const projectsData: Project[] = [
     liveUrl: "https://bangla-news-main.vercel.app/"
   },
   {
-    id: "07",
+    id: "08",
     year: "2026",
     title: "DevStack – Technology Stack Builder",
     description: "A web app for exploring, comparing, and building custom technology stacks.",
@@ -85,7 +95,7 @@ export const projectsData: Project[] = [
     liveUrl: "https://devstack-hub.netlify.app/"
   },
   // {
-  //   id: "05",
+  //   id: "06",
   //   title: "Cognition Neural Canvas",
   //   year: "2024",
   //   description: "Node-based workflow designer connecting LLM reasoning pipelines with low-latency streaming endpoints.",
@@ -93,7 +103,7 @@ export const projectsData: Project[] = [
   //   image: "/projects/project5.jpg"
   // },
   // {
-  //   id: "06",
+  //   id: "07",
   //   title: "Echo Minimalist Audio",
   //   year: "2023",
   //   description: "Cloud audio studio with Web Audio API synthesis, waveform scrubbing, and lossless multi-track exports.",
